@@ -1,0 +1,21 @@
+# Python build and cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Configuration and secrets
+.env
+
+# Assignment / Project requirements and context
+prd.md
+trd.md
+pdf_content.txt
+Backend_DevOps_Assignment.pdf
